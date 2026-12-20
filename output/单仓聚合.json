@@ -554,7 +554,7 @@
     },
     {
       "key": "Doubanaaaa",
-      "name": "🐮【更新日期:20261219】🐮",
+      "name": "🐮【更新日期:20261221】🐮",
       "type": 3,
       "api": "csp_NewDouBanGuard",
       "indexs": 1,
@@ -1070,6 +1070,14 @@
       "name": "🤡魔都┃动漫🤡",
       "type": 3,
       "api": "csp_AnimeAiMoDuGuard",
+      "searchable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "BookYunTing",
+      "name": "🎃‍小云┃听书🎃",
+      "type": 3,
+      "api": "csp_BookYunTingGuard",
       "searchable": 1,
       "changeable": 0
     },
